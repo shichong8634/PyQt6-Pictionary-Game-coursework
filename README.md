@@ -23,7 +23,8 @@ Players take turns drawing randomly selected words while the other player attemp
 
 ## Screenshots
 
-Screenshots of the application interface and gameplay will be provided here.
+![operation1](screenshots/operation1.png)
+![operation2](screenshots/operation2.png)
 
 ## Technologies Used
 
