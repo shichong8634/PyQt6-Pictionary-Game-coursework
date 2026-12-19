@@ -1,0 +1,73 @@
+/* Change the font and size for all text */
+* {
+    font-family: "Caveat";
+    font-size:18px;
+}
+
+
+/* Button */
+QPushButton {
+background-color: #D6EAF8;
+color: black;
+border-radius: 2px;
+font-size: 17px;
+font-weight: bold;
+}
+QPushButton:hover{
+ background-color: red;
+}
+QPushButton:pressed {
+ background-color: yellow;
+}
+QPushButton:disabled {
+ background-color: #999999;
+ color: #555555;
+}
+
+/* Set menu title color */
+QToolBar QToolButton{
+  color: black;
+}
+
+/* ToolBar*/
+QToolBar {
+    background-color: white;
+    color: black;
+}
+
+QToolBar QToolButton {
+    background-color: white;
+    color: black;
+}
+
+QToolBar QToolButton:hover {
+    background-color: #FF80CC;
+}
+
+/* Qmenu */
+QMenuBar {
+    background-color: white;
+    color: black;
+}
+
+QMenuBar::item {
+    color: black;
+    background-color: white;
+}
+
+QMenuBar::item:selected {
+    background-color: #D7FF4F;
+    color: black;
+}
+
+QMenu {
+    background-color: #D7FF4F;
+    color: black;
+}
+
+QMenu::item:selected {
+    background-color: #FF80CC;
+    color: black;
+    border-radius: 2px;
+}
+
